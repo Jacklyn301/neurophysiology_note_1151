@@ -384,20 +384,20 @@ title: Neurophysiology_1st_midterm_exam
 
 $$
 \begin{align}
-E_\text{ion} &=\frac{RT}{zF}\ \ln (\frac{[\text{ion}]_\text{out}}{[\text{ion}]_\text{in}})\\
-& \text{其中:}\\
+E_\text{ion} &=\frac{RT}{zF}\, \ln (\frac{[\text{ion}]_\text{out}}{[\text{ion}]_\text{in}})\\[0.6em]
+& \text{其中:}\\[0.6em]
 E & =\text{該離子造成的膜電位}\\
 z & =\text{離子電荷}\\
-R & =8.314\ J/mol\cdot K\\
+R & =8.314\, J/mol\cdot K\\
 T & =\text{絕對溫度}\\
-F & =\text{法拉第常數:}\  96485\  C/mol
+F & =\text{法拉第常數:}\, 96485\, C/mol
 \end{align}
 $$
 
 - 我們可以基本將其簡化成:
 
 $$
-\boxed{E_\text{ion}=\frac{62}{z}\ \text{mV} (\log\frac{[\text{ion}]_\text{out}}{[\text{ion}]_\text{in}})}
+\boxed{E_\text{ion}=\frac{62}{z}\,\text{mV} (\log\frac{[\text{ion}]_\text{out}}{[\text{ion}]_\text{in}})}
 $$
 
 #### 接下來我們來開始可怕的計算地獄吧... 🙂
@@ -414,13 +414,13 @@ $$
 - 如果該膜僅選擇性滲透鉀離子，那麼膜電位為:
 
 $$
-E_K = \frac{62}{+1}(\log\frac{5}{140})=-89.72\ \text{mV}
+E_K = \frac{62}{+1}(\log\frac{5}{140})=-89.72\,\text{mV}
 $$
 
 - 如果該膜僅選擇性滲透鉀離子，那麼膜電位為:
 
 $$
-E_{Na}= \frac{62}{+1}(\log\frac{150}{15})=+62\ \text{mV}
+E_{Na}= \frac{62}{+1}(\log\frac{150}{15})=+62\,\text{mV}
 $$
 
 - 由於膜上面同時有鉀離子跟鈉離子，所以我們可以推測，無論是在靜止膜電位、去極化、過極化，膜電位基本上都會在大約 -90mV跟+62mV 之間
@@ -429,7 +429,7 @@ $$
 #### how to caculate the free energy $\Delta G$ ?
 - 想要計算 "溶質從 $C_S$ 跑到 $C_E$ "，可用以下公式:
 
-$$\Delta G = RT \ \ln\frac{C_E}{C_S}+zF\Delta \psi$$
+$$\Delta G = RT \,\ln\frac{C_E}{C_S}+zF\Delta \psi$$
 
 - 此公式相當於 "運輸一莫耳的物質需要的能量"，並同時將濃度梯度跟電場梯度加起來
 - 此處的 $\Delta \psi$ 就是剛才計算的膜電位
@@ -438,28 +438,28 @@ $$\Delta G = RT \ \ln\frac{C_E}{C_S}+zF\Delta \psi$$
 
 |ion types|細胞內濃度|細胞外濃度|
 |---|---|---|
-|鉀離子 $K^+$ |140 mM|5 mM|
-|鈉離子 $Na^+$ |15 mM|150mM|
+|鉀離子 $K^+$|140 mM|5 mM|
+|鈉離子 $Na^+$|15 mM|150mM|
 
 - 同時我們以剛才算的為例，定義膜電位: $-67.55\text{mV} \approx -0.068\text{V}$
 - 我們分別計算鈉離子跟鉀離子的跨膜運輸的自由能
 
 $$
 \begin{align}
-\Delta G_{Na^+} & = RT \ \ln\frac{[Na^+]_E}{[Na^+]_S}+zF\Delta \psi\\
-& =8.314\times 310\ \text{K}\times (\ln\frac{0.150}{0.015}) + 1\times 96485\times (+0.068)\\
-& =5935+6561=12.496\ \text{kJ/mol}\\
-\Delta G_{K^+} & = RT \ \ln\frac{[K^+]_E}{[K^+]_S}+zF\Delta \psi\\
-& = 8.314\times 310\ \text{K}\times (\ln\frac{0.140}{0.005}) + 1\times 96485\times (- 0.068)\\
-& = 8588+(-6561)=2.027\ \text{kJ/mol}
+\Delta G_{Na^+} & = RT \,\ln\frac{[Na^+]_E}{[Na^+]_S}+zF\Delta \psi\\[0.5em]
+& =8.314\times 310\,\text{K}\times (\ln\frac{0.150}{0.015}) + 1\times 96485\times (+0.068)\\[0.5em]
+& =5935+6561=12.496\,\text{kJ/mol}\\[1em]
+\Delta G_{K^+} & = RT \,\ln\frac{[K^+]_E}{[K^+]_S}+zF\Delta \psi\\[0.5em]
+& = 8.314\times 310\,\text{K}\times (\ln\frac{0.140}{0.005}) + 1\times 96485\times (- 0.068)\\[0.5em]
+& = 8588+(-6561)=2.027\,\text{kJ/mol}
 \end{align}
 $$
 
 - 由於鈉鉀幫浦為 "3鈉出，2鉀進，使用1 ATP" ，因此我們可以推測每使用1 ATP，用來運輸的能量為:
 
-$$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\ \text{kJ}$$
+$$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 
-- 雖然ATP水解的自由能為$-30.5\ \text{kJ/mol}$，但是在身體的狀態條件下，為高 ATP/低 ADP的比例，這樣會讓反應更偏向釋放能量。因此ATP水解的實際自由能變化可以達到 $-50\  \text{kJ/mol}$
+- 雖然ATP水解的自由能為$-30.5\,\text{kJ/mol}$，但是在身體的狀態條件下，為高 ATP/低 ADP的比例，這樣會讓反應更偏向釋放能量。因此ATP水解的實際自由能變化可以達到 $-50\, \text{kJ/mol}$
 - 由於 $50>41.542$ ，鈉鉀幫浦確實有辦法用一ATP就做到 "3鈉出，2鉀進" 的目標 🐱
 
 #### potassium channel
@@ -496,9 +496,17 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\ \text{kJ}$$
    - 注入中電流，產生動作電位
    - 注入更強的電流，動作電位的波型**並未改變**，但是頻率增加
 - 在髓鞘化的軸突中，動作電位透過跳躍傳導 (**saltatory conduction**)，在node of Ranvier之間跳躍傳遞
+- 這導致可能原本50次動作電位才可以到達的距離，做5次就到達了，只有郎氏節的地方可以產生動作電位
+- 而其他地方被髓鞘包覆，就沒有辦法 "漏電"，這可以說是一個很省能也很有效率的方式，尤其是對於軸突很細的動物來說
 
 ![image alt](https://cdn.britannica.com/45/54745-050-282C0AAE/current-action-potential-Conduction-axon-myelin-sheath.jpg)
 
+#### 髓鞘化失敗的結果
+- 如果髓鞘遭受到特定攻擊，此時膠細胞就會飛過來，想要修復東西，這種修復有時也會造成損傷成本
+  - **guillain-barre syndrome:** 一種自體免疫疾病，T cell不小心進入細胞，攻擊了大腦的髓鞘
+  - **Multiple scleerosis:** 其他的細胞，包含血液中的巨噬細胞，進入了大腦，target髓鞘，導致軸突的去髓教化
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/guillain-barre_syndrome_and_destruction_of_myelin_sheath_1001.jpg)
 
 #### optogenetics
 - 也就是光遺傳學
@@ -507,8 +515,8 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\ \text{kJ}$$
 - 如果需要target特定的腦細胞，那就選擇該細胞會表現的promoter，然後把opsin的基因引入大腦
 - 只有可以識別該promoter的TF (通常僅存在於特定細胞)，才可以表現opsin基因
 - 舉幾個例子: 
-  - Channelrhodopsin: 照藍光 (460 nm) 可以促進鈉離子進入 (去極化)
-  - Halorhodopsin: 照黃光 (580 nm) 可以促進氯離子打開 (過極化)
+  - **Channelrhodopsin:** 照藍光 (460 nm) 可以促進鈉離子進入 (去極化)
+  - **Halorhodopsin:** 照黃光 (580 nm) 可以促進氯離子打開 (過極化)
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/description_of_optogenetics_0924.png)
 
@@ -741,6 +749,7 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\ \text{kJ}$$
 - 分泌囊泡會透過微管跟motor protein的kinesin運到軸突末端
 - 一旦感受到動作電位傳到軸突末端，胞吐作用 (exocytosis) 發生，囊泡融合到細胞膜，使神經傳遞物釋出
 - 胞吐作用的級聯反應由**鈣離子**流入軸突末端觸發
+
 
 ![image alt](https://biologynotesonline.com/wp-content/uploads/2023/06/20200424-diagram-synaptic-transmission.webp)
 
@@ -1615,3 +1624,161 @@ Cp-->|GABA|Gp([Globus pallidus<br>蒼白球])-->|GABA|Th([丘腦<br>會合])-->|
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/human_midbrain_anatomy_structure_1030.webp)
 
+
+#### The Motor Circuit
+- 黑質屬於充滿多巴胺能神經元的一個區域，corpus striatum 的一部份
+- 還有一部份多班胺能神經元位於mesolimbic system (也就是VTA)，投射到前腦 (forebrain) 的 nucleus accumbens，獎勵迴路的重點之一
+- 在動作區域的神經元會釋放麩胺酸，投射到 putamen
+- putamen 接下來會釋放 GABA
+- 蒼白球 globus pallidus 也會投射 GABA 到視丘
+
+> [!Note]
+> - caudate nucleus: 尾核
+> - putamen: 殼核
+> - globus pallidus: 蒼白球
+> - 這幾個區域共同形成紋狀體
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/overall_structure_of_motor_circuit_1204.png)
+
+### 基底核
+- 中樞神經聚集在一起，在中樞神經叫做nucleus，在周邊神經是ganglia
+- 你在做horizontal 切大腦時，你會發現原本應該有白質的地方出現神經元團塊，也就是被白質圍繞的灰質
+- 裡面最大的構造，就是紋狀體
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/horizontal_slicing_of_basal_ganglia_anatomy_1205.png)
+
+- PD 跟 HD 都是因為基底核出問題了
+- 其中GABA能神經元 (紋狀體為主) 的死導致了 HD 異動症，nigra 的多巴胺神經元死亡是PD 的原因
+
+#### 邊緣系統
+- 主要構造包含: 
+  - cingulate gyrus: 扣帶迴
+  - amygdaloid body: 杏仁核
+  - septal nuclei: 隔核
+  - insula: 島葉
+
+#### James Papez 
+- 提出一個假說，認為大腦中存在一條與情緒體驗相關的神經迴路
+  - 情緒不是由單一腦區產生，而是由多個互相連接的腦區共同參與
+  - 後來研究發現，這條迴路也與記憶功能密切相關，尤其是 episodic memory（情節記憶）
+
+```mermaid
+flowchart LR
+
+A[Hippocampal<br> formation<br>海馬結構]-->B[Fornix<br>穹窿]-->C[Mammillary<br> bodies<br>下視丘的乳頭體]-->D[Mammillothalamic<br> tract<br>乳頭丘腦束]-->E[Anterior<br> thalamic nuclei<br>丘腦前核]-->F[Cingulate gyrus<br>扣帶回]-->G[Cingulum → <br>Entorhinal cortex<br>扣帶束 → 內嗅皮質]-->H[Back to <br>Hippocampal formation<br>透過 perforant<br>pathway 等連接回到海馬]
+```
+
+> [!Tip]
+> - hippocampus 這傢伙甚麼東西都會參與 🙂
+
+#### 記憶是什麼
+
+- 顳葉跟海馬迴非常非常近，也有很多交連
+- 尾核前端以及背側視丘有關係
+- 左內側額葉: 和數學運作有關
+- 有時候，hippocampus 無法把短期記憶變成長期記憶
+- 有人在做顳葉癲癇的患者手術，挖掉一大塊腦區，順便不小心 (?) 挖掉海馬迴，這導致他無法形成新的記憶
+- consolidation (固化) 記憶的區域，就是皮質
+- 內側顳葉，跟視覺記憶有關係
+
+#### 記憶分類
+- **implicit**: 主要是跟 "如何做事" 有關係，例如開刀技術
+- **explicit**: 可以用口述的記憶，例如某個畫面或聲音
+  - 可以是事件
+  - 也可以是某個事實
+
+> [!Note]
+> amnesia: 主要是 explicit 的相關記憶喪失
+
+- retrieval: 可收取，也就是提取記憶
+- 睡眠對記憶固化很重要
+
+#### 短記憶
+- short term memory: 主要是最近事件，例如路過陌生人
+- working memory: 例如背誦數字跟資料
+
+> [!Note]
+> - **working memory = 執行動作的記憶** (電話號碼打過就忘了)
+
+#### 長期記憶
+- 需要結構上的大腦改變，這包含基因啟動或是抑制，導致突觸改變 (也就是突觸棘生成)
+- 這可以將短期變成長期記憶
+- 當然，這個過程需要能量消耗
+
+### 海馬三突觸迴路
+- 說明資訊如何進入 hippocampus、經過不同區域處理，再輸出到其他腦區
+
+```mermaid
+flowchart LR
+A[Entorhinal cortex（EC）<br>內嗅皮質<br>主要由 layer II 輸入]-->B([1st synapse<br>Perforant pathway])-->C[Dentate gyrus（DG）<br>顆粒細胞<br>Granule cells]-->D([2nd synapse<br>Mossy fibers])-->E[CA3<br>Pyramidal<br>neurons]-->F([3rd synapse<br>Schaffer collaterals])-->G[Subiculum / <br>Entorhinal cortex<br>資訊輸出與回饋]
+```
+
+#### entorhinal cortex 
+- 它是 cerebral cortex 與 hippocampal formation 之間非常重要的接口
+- 它可以接收來自不同皮質區域的資訊
+
+##### Layer II：Perforant pathway
+- EC layer II 的神經元會投射到 dentate gyrus，並且也有投射到 CA3 的路徑
+
+##### Layer III：Temporoammonic pathway
+- EC layer III 可以直接投射到 CA1 和 subiculum
+- 也就是說，EC 不一定要先經過 DG 和 CA3 才能影響 CA1。它還有一條直接的輸入路徑
+
+#### Dentate gyrus
+- Granule cells 這些神經元接收 EC 經由 perforant pathway 傳入的資訊，再透過 axons 將訊號傳送到 CA3
+- 這些 axons 稱為 Mossy fibers（苔蘚纖維）
+
+> [!Tip]
+> ##### DG 功能:  Pattern separation
+> - 假設你每天都走同一條路去學校。今天路邊有一台紅色汽車，明天則換成藍色汽車
+> - 兩個情境非常相似，但你仍然需要辨認它們是不同的經驗
+> - DG 參與將高度相似的輸入模式區分開來，有助於避免相似記憶互相混淆
+
+#### CA3
+- 主要興奮性神經元是 pyramidal neurons（錐體神經元），接收兩種重要輸入: 
+   - DG granule cells 的 mossy fibers
+   - EC 直接傳入的 perforant pathway
+- CA3 最有特色的地方是 Recurrent collateral connections（反覆側枝連接）
+- CA3 的 pyramidal neurons 不只向 CA1 傳遞訊號，也會透過軸突側枝彼此連接
+
+> [!Tip]
+> ##### CA3 功能: Pattern completion
+> - 假設你在某家咖啡廳見過一個朋友
+> - 幾個月後，你只看到那家咖啡廳的裝潢，就想起當時和朋友聊天的情境
+> - 即使輸入資訊不完整，大腦仍然可能重新建構原本的記憶
+
+|區域|代表性功能|
+|---|---|
+|DG|Pattern separation|
+|CA3|Pattern completion|
+
+#### CA1 
+- 可以整合...
+  - 經過 DG、CA3 處理的資訊
+  - EC 直接傳入的資訊
+- CA1 的 pyramidal neurons 接著將訊號傳送至 subiculum 和 entorhinal cortex 等區域
+- 這讓海馬的資訊可以回到更廣泛的皮質網路
+
+### hindbrain
+- hindbrain 由 後腦跟末腦組成
+
+#### metencephalon
+- 有橋腦 (pons) 跟小腦 (cerebellum)，橋腦將感覺跟動作神經的路徑傳到脊髓
+  - 三叉神經 (trigeminal)、外展神經 (abducens)、顏面神經 (facial)、前庭耳蝸神經 (vestibulocochlear) 都是從橋腦起源的
+- 其表面神經與小腦相連 
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/lateral_view_of_brain_stem_1204.png)
+
+#### 呼吸中樞
+- pol 有兩個呼吸控制中心:
+  - apneustic (長吸中樞)
+  - pneumotaxic (呼吸調節中樞)
+- 他們跟延髓的節律中心 (rhythmicity area) 一起作用配合，以控制呼吸
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/brain_stem_respiratory_center_structure_1204.png)
+
+#### Cerebellum
+- 大腦中第二大的構造，僅次於端腦
+- 一樣，灰質在外，白質在內
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/cerebellum_anatomy_structure_1204.png)
