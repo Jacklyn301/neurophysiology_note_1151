@@ -1780,5 +1780,256 @@ A[Entorhinal cortex（EC）<br>內嗅皮質<br>主要由 layer II 輸入]-->B([1
 #### Cerebellum
 - 大腦中第二大的構造，僅次於端腦
 - 一樣，灰質在外，白質在內
+- 分為四層: 
+  - **molecular layer (分子層)**: 衛星細胞跟basket cell
+  - **purkinje layer (普肯耶層，深色)**: 普肯耶細胞, Bergmann gila 跟 Candelabrum cell
+  - **granular layer (顆粒層)**: 顆粒細胞，單極細胞，高基細胞
+  - **white matter (白質)**
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/cerebellum_anatomy_structure_1204.png)
+
+- 接收來自關節、肌肉、肌腱的 **"本體感受器" (propriocepters)**
+- 跟基底核以及動作皮質互動，以控制個體的行為
+  - 來自小腦的纖維會穿過紅核，去到視丘，然後是運動皮質
+- 小腦跟運動學習有關係，以及控制力量的大小跟產生時間，幫助維持動作跟平衡
+
+### Myelencephalon
+- 也就是脊髓腦，由延髓 (medulla oblongata) 組成
+- 無論是往上走還是往下走的信號，都要穿過延髓
+  - 這些管道在一個三角形的結構 (也稱為pyramids) 兩側穿過
+  - 第VIII, IX, X, XI, and XII 對腦神經起源於延髓
+- 他們包含自主呼吸根心血管回應跟節律控制的細胞，所以也被稱為生命中樞
+- 延髓跟橋腦 (apneustic and pneumotaxic area) 一起共同作用調節呼吸
+
+#### RAS
+- **Reticular Activating System（RAS，網狀活化系統）**，可以把它理解成大腦的「清醒度控制系統」
+- 它負責協助我們調節...
+  - wakefulness（清醒狀態）
+  - alertness（警覺性）
+  - consciousness（意識）
+
+> [!Tip]
+> - 例如: 
+>   - 睡著時，RAS 活性與相關喚醒系統的活動下降
+>   - 聽到突然的巨大聲響，喚醒系統可以迅速提高警覺性
+>   - 上課聽教授講課時，它協助維持清醒，讓你能持續接收外界資訊 🤣
+
+- 包含 **brainstem reticular formation** 的神經元及其上行投射系統。
+- 主要涉及...
+  - Medulla oblongata（延腦）
+  - Pons（橋腦）
+  - Midbrain（中腦）
+- 一些藥物作用於RAS，例如抑制劑 (Benadryl® and
+Ambien®) 跟興奮劑 (caffeine)
+
+#### 起來了
+> [!Note]
+> - 既然睡覺是跟抑制有關，其實他也跟GABA有關，事實上，下視丘副外側神經核 (VLPO) 會把GABA 釋放到 RAS 以及其他區域，使睡眠發生
+> - 那起來 (arousal) 的話，就是活化，由橋腦的乙醯膽鹼釋放於視丘造成
+
+- 這個動作會促進感覺神經元的資訊傳遞到大腦皮質
+- 同時，下視丘根基底前腦會釋放單胺類到大腦皮質，進一步增加訊號
+- 有一種興奮性神經肽，也就是orexin (下視丘分泌素)，由下視丘的外側區釋放
+
+> [!Tip]
+> - 如果下視丘外側神經元流失，會導致**嗜睡症 (narcolepsy)** 出現，而且是那種 "立即倒頭就睡" 的那種嗜睡 🙂
+
+#### 睡著了
+- 睡眠的影響跟基因有關係，同時也會受到環境影響
+- 涉及的神經傳遞物包含GABA、腺苷等等
+
+> [!Note]
+> - 對了，組織胺 (histamine) 在某些情況下會讓人更清醒，因此一些抗組織胺的藥物，會導致嗜睡 😗
+
+#### 腦波圖案
+- REM: 快速動眼期，這時會大量作夢
+  - 腦電圖會顯示出 $\theta$ 波 (波幅較小)，屬於第一期波
+- Non-REM: 也就是所謂的resting sleep
+  - 腦電圖會出現 "slow-wave"，屬於第三期跟第四期的波，波幅較大，屬於慢波
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/stage_1_2_3_of_wave_of_EEG_during_sleep_1215.jpg)
+
+#### 睡眠週期
+- 人們剛入睡時，會進入非快速動眼期，並且順利度過四種stage的腦波
+- 接下來，人會從Non-REM 重新進入 REM
+- 這個週期大概是九十分鐘，每人晚上大概經過五次左右
+- 多數人會在夢中醒來，也就是在REM時醒來
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/refs/heads/main/what-is-a-sleep-cycle_1280x.avif)
+
+
+#### REM
+- 一些腦區會在REM時最活躍，甚至比清醒時還活躍
+- 活躍的腦區包含邊緣系統等等，呼吸根新綠在此時可能不像是平常一樣規則
+- 這可以促進 nondeclarative 記憶的固化
+
+#### Non-REM
+- 此時神經元放電的頻率會降低，血流量跟能量代謝會降低，同時呼吸跟心律回復正常
+- 這段時間可以修復ROS導致的代謝損傷並未神經可塑性提供所需要的時間
+- 有利於空間記憶跟 declarative 記憶的固化
+
+|REM|Non-REM|
+|---|---|
+|nondeclarative|declarative|
+|非陳述性記憶|可陳述性記憶|
+
+#### 其餘的睡眠好處
+- 學習後大概三小時去睡覺，可以改善陳述性記憶的固化
+- 也可能有助於預防AD中異常蛋白質的聚積
+- 淋巴系統也可以在睡眠時期更加活躍，監測異樣
+
+#### 備註: 膠淋巴系統
+- 也就是**Glymphatic system**
+- 是腦部非常重要的一套液體運輸與廢物清除系統，主要涉及 **cerebrospinal fluid（CSF，腦脊髓液）**、**interstitial fluid（ISF，組織間液）**，以及星狀膠細胞（astrocytes）
+- 也就是說，腦部雖然沒有傳統意義上遍布腦實質的淋巴管網，但仍存在一套與腦脊髓液流動、組織間液交換及廢物清除有關的系統
+- 當腦脊髓液進入大腦的蛛網膜下腔時，他會進入腦血管周圍的空間。這個空間稱為：**Periarterial space（動脈周圍空間）**
+
+> [!Note]
+> - 注意，這不是血管內部的 lumen，而是血管外側周圍的空間，所以 **CSF 並不是直接流進 artery 裡面，而是沿著血管周圍的通道移動**
+
+- AQP4 是一種 water channel，主要大量表現在 astrocytes 的細胞膜上，尤其是包覆血管的 vascular end-feet，它能讓水分子跨越細胞膜。
+- 在 glymphatic model 中，AQP4 被認為有助於 CSF 與 ISF 之間的液體交換及腦內廢物清除
+  - 1\. CSF 沿著 periarterial space 進入腦組織周圍，進入星狀細胞通道
+  - 2\. 水分透過與 astrocytes 相關的通道及周圍路徑進行交換
+  - 3\. ISF 中的代謝廢物被帶入液體清除路徑
+
+> [!Tip]
+> - waste: astrocyte 帶我來囉 🙂🙂
+
+- 接下來，含有代謝廢物的液體會沿著靜脈周圍的空間離開腦組織，之後可以進一步連接到
+  - Meningeal lymphatic vessels（腦膜淋巴管）
+  - 頸部深層淋巴結（deep cervical lymph nodes）
+- 最終將部分腦部代謝廢物帶離 CNS
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_model_of_Glymphatic_system_1215.png)
+
+### Visualizing the Brain
+- X射線電腦斷層掃描 (computer tomography): 觀察軟組織對 X 射線的吸收
+- 正子斷層掃描 (Positron emission tomography, PET): 注入血液的葡萄糖放射性同位素，會釋放正電子，並在活躍的組織中釋放 $\gamma$ -ray
+  - 這可以用來監測癌症、研究腦代謝、監測抑鬱症等等
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/positron-emission-tomography-scan-of-the-human-brain-when-it-is-awake.webp)
+
+- 磁振造影 (Magnetic resonance imaging, MRI): 由於組織中的質子會在強磁場的作用下排列有序，不同組織間的水含量不同，因此，質子排列也有差異
+  - 在造影前還可以透過造影劑來增強影像
+  - 這可以清晰看出灰質、白質、腦脊髓液之間的界線
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/comparison_of_MRI_scan_of_brain_between_mild_TBI_and_severe_TBI_1216.jpg)
+
+- fMRI: 看的是血流量，間接可視化不同腦區的活動
+  - 如果Glu釋放，會導致該區域血管擴張，這讓興奮性神經元跟血流量增加呈現正相關
+  - 活躍的腦區接收更多氧合的血紅素，這也被稱為血氧水平依賴性反映 (**blood oxygenation level dependent, BOLD**)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/comparison_of_PET_MRI_and_fMRI_scan_of_brain_of_a_16-year-old_girl_1215.png)
+
+
+- Magnetoencephalogram (MEG): 腦磁圖
+  - 看的是突觸產生電流後出現的磁場
+  - 由SQUIDS，也就是 superconducting quantum interference devices 感測
+  - 用於制定癲癇手術或是腦部腫瘤切除手術的方案
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Magnetoencephalogram_instrument_and_usage_1215.jpg)
+
+- Electroencephalogram (EEG): 腦電圖
+  - 頭皮上貼電極，檢測皮質細胞體跟突觸產生的電位
+  - 常見的波包含 $\alpha$ 、 $\beta$ 、 $\theta$ 、 $\delta$ 等
+
+---
+
+## week 8
+### The spinal cord 簡介
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/refs/heads/main/overall_structure_of_central_nervous_system_including_brain_and_spinal_cord_1215.jfif)
+
+- **白質在外，灰質在內**
+- 它們從顱骨的枕骨大孔 (foramen magnum) 一路延伸到第一腰椎 (lumbar vertebra)
+- 裡面的灰質呈現蝴蝶型排列，有左背角跟右背角 (dorsal horn)，以及左腹角跟右腹角 (ventral horn)
+  - 通常感覺在腹側，動作在背側
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/overall_structure_of_spinal_cord_1215.png)
+
+- 資訊的傳遞分為上行跟下行: 
+
+| 比較  | Ascending | Descending |
+| --- | --- | --- |
+| 主要功能 | 傳遞感覺 | 傳遞運動命令 |
+| 資訊方向 | Caudal → Rostral | Rostral → Caudal |
+| 主要來源 | Sensory receptors | Motor-related brain regions |
+| 主要目的地 | Brain | Spinal interneurons / motor neurons |
+
+### Ascending Tracts
+- 我們身體有很多 sensory receptors，負責偵測不同類型的刺激。這些資訊會透過不同的 ascending pathways 傳到 CNS
+
+#### 交叉
+> [!Tip]
+> - **Decussation = 神經纖維從 CNS 的一側跨越到另一側。**
+
+- 例如右側身體的 sensory information，可能交叉到左側 CNS。
+- 左側 motor cortex 的命令，可能交叉到右側 spinal cord
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_of_Ascending_Tracts_in_CNS_1215.png)
+
+##### DCML
+- 第一，交叉的位置可能發生在延髓 (**Medulla oblongata**)
+- 這裡的交叉稱為 **Sensory decussation（感覺交叉）**
+- ex: vibration information
+
+##### Spinothalamic tract
+- 這個交叉稱為 **Spinal decussation**
+- 疼痛和溫度感覺通常都是這種，在進入脊髓後約一至兩個節段內交叉
+
+##### Lateral corticospinal tract
+- 在髓質的pyramids交叉
+- 是 descending motor pathway，訊號從 cerebral cortex 出發
+- 因此左側大腦皮質主要控制右側身體的精細隨意運動
+
+### Descending Tracts
+- 主要是兩種: 
+
+#### 錐體通路
+- 大腦皮質直接往脊髓跑，中間沒斷
+- 這些神經元的soma位於 precentral gyrus (初級運動皮質) 以及 superior frontal gyrus (額上迴)
+  - 大約8成的它們在**延髓的錐體束交叉**，並向下延伸，形成外側皮質脊髓束
+  - 剩下2成沒有交叉的，直接向下延伸形成**前皮質脊髓束**，他們會在將要離開脊髓後才交叉
+- 
+  
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_of_pyramidal_tract_1215.png)
+
+#### 錐體外通路
+- 不是起源於皮質，而是腦幹開始，並受到紋狀體、黑質跟丘腦的運動迴路控制
+- 所以所謂的錐體外症候群，就是指這條通路上的訊號出現問題
+- **Reticulospinal tracts**: 網狀脊髓束，是最主要的通路，來自於腦幹當時形成的reticular formation
+  - 這個區域可以受到基底核、小腦影響，當然，大腦皮質也可以
+- **Rubrospinal tracts**: 紅核脊髓束，起源於紅核
+- **Vestibulospinal tracts**: 前庭脊髓束，源於前庭神經核 (這條是不交叉的喔)
+
+> [!Note]
+> - 簡單說...
+>   - 錐體通路：偏向隨意運動（voluntary movement），尤其是精細、精確的動作
+>   - 錐體外通路：偏向姿勢、平衡、肌肉張力，以及自動化運動的調節。
+
+### 小總結
+
+| 比較項目 | Pyramidal system（錐體通路） | Extrapyramidal system（錐體外系統） |
+| --- | --- | --- |
+| **主要構造** | Cerebral cortex 的 motor areas | Basal ganglia、brainstem motor nuclei |
+| **主要神經路徑** | Corticospinal tract、Corticobulbar tract | Reticulospinal、Vestibulospinal、Rubrospinal、Tectospinal tracts |
+| **主要起點** | Primary motor cortex、Premotor cortex 等 | Reticular formation、Vestibular nuclei、Red nucleus、Superior colliculus；基底核迴路則涉及多個皮質與皮質下核團 |
+| **經過 Medullary pyramids** | 是，corticospinal fibers 經過 | 否，這些下行路徑不經過錐體 |
+| **主要交叉位置** | Corticospinal fibers 多在 caudal medulla 交叉 | 依不同 tract 而異 |
+| **是否直接投射至 spinal cord** | Corticospinal tract 直接下行至脊髓 | Brainstem descending tracts 直接下行；Basal ganglia 本身不直接投射至脊髓 |
+| **主要作用對象** | Spinal interneurons、α-motor neurons；Corticobulbar 則投射至腦幹運動核 | Spinal interneurons、motor circuits，並透過基底核迴路調節皮質運動活動 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
