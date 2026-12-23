@@ -108,7 +108,7 @@ title: Neurophysiology_1st_midterm_exam
    - 多數需要治療的AD患者已經出現嚴重的皮質損傷，因此藥物的輔助可能差強人意
 
 #### 治療
-- 目前已經少有侵入性治療，除非你是嚴重的癲癇或是腦瘤，部通常不畏隨便取腦組織
+- 目前已經少有侵入性治療，除非你是嚴重的癲癇或是腦瘤，不然通常不會隨便取腦組織
 - 多數檢測病情的方式，可能會用fMRI掃描
 
 > [!Tip]
@@ -234,8 +234,8 @@ title: Neurophysiology_1st_midterm_exam
 - **astrocyte:** 調節神經元外部環境、BBB生成
 - **ependymal cell:** 形成腦脊髓液
 
-### 來插話一下 🙂
-#### CCI and astrocyte hyperplasia
+#### 來插話一下 🙂
+##### CCI and astrocyte hyperplasia
 - 咱們洪老師做一個實驗，看看給老鼠創傷型腦傷會發生啥事
 - 我們來分析下圖片...
   - **sham** = 控制組做的假手術，為了避免必須的手術造成的數據影響，給正常老鼠也開顱
@@ -249,7 +249,7 @@ title: Neurophysiology_1st_midterm_exam
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/gliptin_seems_to_reduce_astrocyte_hyperplasia_in_CCI_mice_0922.png)
 
-#### CCI and neurogenesis
+##### CCI and neurogenesis
 - 這張也是創傷型腦傷的相關實驗，CCI會使個體的辨識功能變差 (也就是變笨)，但是這些老鼠的神經元依然會增生，所以為什麼有了多的神經元卻反而不一定聰明?
 - 因此用**標記DCx蛋白**，看看 "新生的神經元" 發生甚麼事情，結果發現新神經元的生長位置和型態，伴隨膠細胞的過度活化，似乎變得不太正常，長相和排列方式和原神經元不一致
 
@@ -258,7 +258,7 @@ title: Neurophysiology_1st_midterm_exam
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/CCI_can_induce_abnormal_neuron_growing_by_using_DCx_as_label_0922.png)
 
-#### microgila morphology
+##### microgila morphology
 - 以下這張圖為老鼠被車撞後導致的大腦受損
 - 紫色的是Nissl stain的soma，而**深棕色的是microglia，在大腦受損後迅速聚集**
 
@@ -270,19 +270,20 @@ title: Neurophysiology_1st_midterm_exam
 - 穩定細胞外環境，維持神經功能正常
 - 他也有維持細胞外的鉀離子濃度的功能
 
-> 這是突觸的顯微鏡圖，周圍被astrocyte包圍，這其實阻擋了neuroteansmitter外露，導致不正常的突觸放電
+> [!Note]
+> - 這是突觸的顯微鏡圖，周圍被astrocyte包圍，這其實阻擋了neuroteansmitter外露，導致不正常的突觸放電
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/astrocyte_protect_synapse_from_leakage_of_neurotransmitter_under_electron_microscopy_0923.webp)
 
 #### microgila
 - 巨噬細胞的一種，雖然和血漿中的巨噬細胞有相似特性，但是長相差異奇大
 - 它們是從卵黃囊遷移到形成的神經管，並且被封閉在裡面
-- 只是microgila是透過自我複製來維持數量，血漿裡的巨噬細胞是透過單核球分化形成
+- 只是microgila是**透過自我複製來維持數量**，血漿裡的巨噬細胞是透過單核球分化形成
 - 他維持突觸功能的方式，具體方式就是修剪多餘或是不正常的突觸，這在大腦成熟時修剪神經元中扮演重要功能
 - 除此之外，活化的microglia可以感知ATP，當細胞的壞死導致細胞破裂，裡面的ATP以及其他物質 (DAMP) 會被microglia偵測到
 
 > [!Tip]
-> synapse不能太多，主要是因為大腦需要過濾、甚至去除對某些刺激的反應，過多的突觸可能導致幻聽幻覺。ex: 思覺失調症
+> - synapse不能太多，主要是因為大腦需要過濾、甚至去除對某些刺激的反應，過多的突觸可能導致幻聽幻覺。ex: 思覺失調症
 
 - 巨噬細胞會針對環境或是收到的cytokine，變換型態，這兩種型態在細胞內是相互拮抗的
   - **M1 (classically activated microglia)** = 促發炎、防禦型
@@ -311,8 +312,9 @@ title: Neurophysiology_1st_midterm_exam
 #### ependymal cells
 - 覆蓋在腦室lining的細胞
 - 形成一個結構叫做 **"脈絡叢" (choroid plexuses)**，主要分泌腦脊髓液
+- 脈絡叢在側腦室 (大腦半球) 分布較多
 
-![image alt](https://www.kindpng.com/picc/m/590-5900939_location-and-circulatory-pattern-of-cerebrospinal-fluid-hd.png)
+![image alt](https://i.pinimg.com/736x/de/20/21/de202172ee0bb27e7a31e0c38109f630.jpg)
 
 ---
 
@@ -340,7 +342,7 @@ title: Neurophysiology_1st_midterm_exam
 - 而如果我們給予離子通道，這些離子就會因為滲透壓的差異，開始移動，直到兩邊的鈉離子和鉀離子濃度都相同
 - 由於離子通道的專一性，鉀離子通道就只能讓鉀離子通過，而鈉離子即使有濃度梯度差，也不能穿過細胞膜，反之
 - 離子濃度會受到溫度影響，所以不同溫度下，細胞內外的分布可能會有所不同
-- 這可以從Nernst equation得出
+- 這可以從**Nernst equation**得出
 
 #### 離子的濃度狀況
 - 離子移動的原因其實不只是因為濃度梯度，也會有電位梯度促使離子移動
@@ -351,8 +353,8 @@ title: Neurophysiology_1st_midterm_exam
    - 如果只有鈉離子負責控制，電位大約為 +62 mV
 - 這就是人類的神經元能夠出現的電位範圍
 - 細胞外是鈉多鉀少，細胞內是鈉少鉀多
-- 當pump往內開，鈉離子親和度增加，鉀離子親和度降低
-- 當pump往外開，鈉離子親和度降低，鉀離子親和度增加
+  - 當pump往內開，鈉離子親和度增加，鉀離子親和度降低
+  - 當pump往外開，鈉離子親和度降低，鉀離子親和度增加
 - 鈣離子濃度在細胞外很低，在細胞內更低。原因是因為其會影響細胞級聯反映，主要作為訊息傳遞功能
 
 > [!Tip]
@@ -423,8 +425,9 @@ $$
 E_{Na}= \frac{62}{+1}(\log\frac{150}{15})=+62\,\text{mV}
 $$
 
-- 由於膜上面同時有鉀離子跟鈉離子，所以我們可以推測，無論是在靜止膜電位、去極化、過極化，膜電位基本上都會在大約 -90mV跟+62mV 之間
-- 因為膜對 $K^+$ 的通透性最高，靜止電位就接近 $K^+$ 的平衡電位 (通常在 -70 ~ -90 mV)
+> [!Important]
+> - 由於膜上面同時有鉀離子跟鈉離子，**所以我們可以推測，無論是在靜止膜電位、去極化、過極化，膜電位基本上都會在大約 -90mV跟+62mV 之間**
+> - 因為膜對 $K^+$ 的通透性最高，靜止電位就接近 $K^+$ 的平衡電位 (通常在 -70 ~ -90 mV)
 
 #### how to caculate the free energy $\Delta G$ ?
 - 想要計算 "溶質從 $C_S$ 跑到 $C_E$ "，可用以下公式:
@@ -460,7 +463,9 @@ $$
 $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 
 - 雖然ATP水解的自由能為$-30.5\,\text{kJ/mol}$，但是在身體的狀態條件下，為高 ATP/低 ADP的比例，這樣會讓反應更偏向釋放能量。因此ATP水解的實際自由能變化可以達到 $-50\, \text{kJ/mol}$
-- 由於 $50>41.542$ ，鈉鉀幫浦確實有辦法用一ATP就做到 "3鈉出，2鉀進" 的目標 🐱
+
+> [!Tip]
+> - 由於 $50>41.542$ ，鈉鉀幫浦確實有辦法用一ATP就做到 "3鈉出，2鉀進" 的目標 🐱
 
 #### potassium channel
 - 由四個亞基形成，每個單元中間都有pore loop，裡面的胺基酸序列導致四聚體會 "選擇性的" 讓鉀離子通過，
@@ -489,15 +494,15 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 - 然後soma會進行整合或是確認，然後決定是否要從軸丘啟動動作電位
 
 > [!Important]
-> 所謂的刺激強，並非去極化幅度強。去極化的幅度在正常情況下是不變的，但是較強的信號，會使動作電位的 "頻率" 變高
+> - 所謂的刺激強，**並非去極化幅度強**。去極化的幅度在正常情況下是不變的，但是較強的信號，會使動作電位的 **"頻率" 變高**
 
 - 如果在實驗中刻意注射電流，可以發現: 
    - 注入弱電流，沒有動作電位，因為沒有超過某個threshold
    - 注入中電流，產生動作電位
-   - 注入更強的電流，動作電位的波型**並未改變**，但是頻率增加
+   - 注入更強的電流，動作電位的波型**並未改變**，但是**頻率增加**
 - 在髓鞘化的軸突中，動作電位透過跳躍傳導 (**saltatory conduction**)，在node of Ranvier之間跳躍傳遞
 - 這導致可能原本50次動作電位才可以到達的距離，做5次就到達了，只有郎氏節的地方可以產生動作電位
-- 而其他地方被髓鞘包覆，就沒有辦法 "漏電"，這可以說是一個很省能也很有效率的方式，尤其是對於軸突很細的動物來說
+- 而其他地方被髓鞘包覆，就沒有辦法 "漏電"，這可以說是一個很省能也很有效率的方式，尤其是**對於軸突很細的動物來說**
 
 ![image alt](https://cdn.britannica.com/45/54745-050-282C0AAE/current-action-potential-Conduction-axon-myelin-sheath.jpg)
 
@@ -513,7 +518,7 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 - 透過引入微生物的視蛋白 (opsin，有些可做為離子通道)
 - 只要透過光的刺激，這些被引入大腦中opsin就會打開，改變小鼠的大腦去極化，改變老鼠行為
 - 如果需要target特定的腦細胞，那就選擇該細胞會表現的promoter，然後把opsin的基因引入大腦
-- 只有可以識別該promoter的TF (通常僅存在於特定細胞)，才可以表現opsin基因
+- 只有可以識別該promoter的 TF (通常僅存在於特定細胞)，才可以表現opsin基因
 - 舉幾個例子: 
   - **Channelrhodopsin:** 照藍光 (460 nm) 可以促進鈉離子進入 (去極化)
   - **Halorhodopsin:** 照黃光 (580 nm) 可以促進氯離子打開 (過極化)
@@ -521,9 +526,11 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/description_of_optogenetics_0924.png)
 
 #### 步驟簡介
-- 電壓門控鈉通道通常比鉀通道多
+- 通常: 
+   - 電壓門控鈉通道通常比鉀通道多
+   - 靜止電位的非門控鉀通道較多
 - 去極化時，大量鈉離子往內流，同時鉀離子通道也打開，鉀離子流出
-- 然後鈉通道失活，但是鉀離子通到還開著，因此鉀離子繼續流出，過極化發生
+- 然後鈉通道失活，但是鉀離子通道還開著，因此鉀離子繼續流出，過極化發生
 
 ### 跟烏賊有關的實驗
 #### 為什麼選squid?
@@ -534,10 +541,10 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 - 1939年左右，Hodgkin 和 Huxley開始測量軸突內部電位
 - 放置兩個電極，一個水平插入軸突，一個懸在軸突背側，整個都泡在充滿離子的溶液裡面
 - 這也是第一次他們看出了**overshoot**
-- 神經內部居然變得比外面還正，這件事超重要。因為如果只是在膜上漏電，根本不可能翻到正值。
+- 神經內部居然變得比外面還正，這件事超重要。因為**如果只是在膜上漏電，根本不可能翻到正值**。
 
 > [!Note]
-> 這暗示: 一定有某種正離子大量跑進細胞 😗
+> - 這暗示: 一定有某種正離子大量跑進細胞 😗
 
 #### voltage clamp
 - 1952年，戰爭剛打完沒多久，它們開始想要知道，當動作電位發生時，到底有哪些電流
@@ -545,7 +552,7 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 - 因此他們**利用儀器強制固定膜電位，固定於一個值 (通常是0 mV)**，如果偵測倒任何變化，機器就會透過產生相反的電流，把電流拉回來
 
 > [!Note]
-> 維持電位所需的電流 = 細胞膜本來想要產生的電流
+> - 維持電位所需的電流 = 細胞膜本來想要產生的電流
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/overview_of_axon_potential_experiment_made_by_Hodgkin_and_Huxley_1001.png)
 
@@ -553,19 +560,18 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 - 他們在實驗中，發現了在voltage clamp的情況下，電流的產生可以分成兩種: 
    - **電流A:** 內流狀態，持續時間較短，先出現
    - **電流B:** 外流狀態，持續時間稍長，後出現
-
 - 然後他們分別去測量這兩種電流，到底是由甚麼電流造成，然後他們針對了兩種陽離子: $Na^+$ 和 $K^+$
 - 當拿掉鈉離子，僅僅有鉀離子的狀態下，出現外流的慢速電流，反之，出現的是內流的電流
 
 > [!Tip]
-> 在動作電位中，鈉離子是內流的那一個，鉀離子是外流的那一個
+> - 在動作電位中，鈉離子是內流的那一個，鉀離子是外流的那一個
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/axon_potential_experiment_made_by_Hodgkin_and_Huxley--separation_of_sodium_and_potassium_flow_1001.png)
 
 #### 加入毒素
 ##### TTX
 - TTX target的是鈉離子通道
-- 如果是加入TTX，就不會有任何電流出現。注意，是細胞膜之間的電位幾乎沒有變化，不僅僅是鈉離子動不了而已，就連鉀離子也沒有特別動作，除非刻意改變膜電位，讓鉀離子流出
+- 如果是加入TTX，就不會有任何電流出現。注意，是細胞膜之間的電位幾乎沒有變化，不僅僅是鈉離子動不了而已，就連鉀離子也沒有特別動作，除非刻意改變膜電位 (-65 → 0)，迫使鉀離子流出
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/membrane_potential_with_blockage_of_sodium_channel_by_using_tetrodotoxin_1001.png)
 
@@ -576,7 +582,7 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/membrane_potential_with_blockage_of_potassium_channel_by_using_tetraethylammonium_1001.png)
 
 > [!Important]
-> 所以，我們可以推測，鉀離子要流出前，生理上會出現鈉通道開啟的事件，然後才是鉀離子開始移動
+> - 所以，我們可以推測，鉀離子要流出前，生理上會出現鈉通道開啟的事件，然後才是鉀離子開始移動
 
 #### 鈉通道真的是只有打開嗎?
 - 當把軸突泡在一個 "沒有鈉離子" 的溶液時，當迫使膜電位變成0
@@ -652,7 +658,7 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/lidocaine_structure_1001.png)
 
 > [!Note]
-> - 全身麻醉主要target網狀結構系統，可以影響你的arousal跟sleeping，那全身麻醉基本既是把這系統shutdown
+> - 全身麻醉主要 **target 網狀結構系統**，可以影響你的arousal跟sleeping，那全身麻醉基本既是把這系統shutdown
 > - 例如**propofol**這種藥物 (也被稱為牛奶針)
 
 ![image alt](https://laskerfoundation.org/wp-content/uploads/2021/01/2018clinical_f1-copy.jpg)
@@ -755,7 +761,7 @@ $$\Delta G_\text{total}=3\times 12.496 + 2\times 2.027= +41.542\,\text{kJ}$$
 
 #### 鈣離子流入
 - 鈣離子其實可以結合很多種蛋白質，進而 trigger 級聯反應
-- SNAREs是在細胞膜上面的矛，可以把囊泡拉近細胞膜一點
+- **SNAREs** 是在細胞膜上面的矛，可以把囊泡拉近細胞膜一點
 - Ca 結合 **synaptotagmin**，促進 SNARE-mediated membrane fusion
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/SNARE_protein_cycle_1007.jpeg)
@@ -1243,7 +1249,7 @@ Cp-->|GABA|Gp([Globus pallidus<br>蒼白球])-->|GABA|Th([丘腦<br>會合])-->|
 
 #### Neuropeptide Y
 - 介導壓力反應、晝夜規律、心血管調控等等，在海馬迴可以抑制glu的釋放
-- 是一種 "超強烈餓肚子物質"，leptin會透過意志神經肽Y，來抑制食慾
+- 是一種 "超強烈餓肚子物質"，leptin會透過抑制神經肽Y，來抑制食慾
 
 ---
 
@@ -1488,7 +1494,7 @@ Cp-->|GABA|Gp([Globus pallidus<br>蒼白球])-->|GABA|Th([丘腦<br>會合])-->|
 > [!Important]
 > ##### inside-out
 > - 大腦在分化過程中，stem cell本身位於神經管內側，然後在分化時遷移到外部，逐漸形成六層腦皮質
-> - 越底下的layer，越早先分化，年齡越老 😲
+> - **越底下的layer，越早先分化，年齡越老** 😲
 
 ![image alt](https://media-us.amboss.com/media/thumbs/big_5c9b839e6674b.jpg)
 
@@ -1509,7 +1515,7 @@ Cp-->|GABA|Gp([Globus pallidus<br>蒼白球])-->|GABA|Th([丘腦<br>會合])-->|
 - 通常來說，只要動物做某些行為 (或著 "看到對方做某些行為")，這個區域就會放電
 
 > [!Tip]
-> - 這被認為是 "鏡像神經元" 所造成的放電
+> - 這被認為是 **"鏡像神經元"** 所造成的放電
 
 - mirror neuron 其實在頂葉也有出現
 - 這些神經元也跟腦島、扣帶迴 (cingulate gyrus) 連結，因此被認為跟情緒也有關係
@@ -1562,11 +1568,11 @@ Cp-->|GABA|Gp([Globus pallidus<br>蒼白球])-->|GABA|Th([丘腦<br>會合])-->|
 ### 進一步整理語言能力
 #### Broca's area
 - 主要控制人說話
-- 如果出現問題，會出現 "nonfluent-aphasia"，並非病患不懂語言，而是講不出來，導致本身的語言功能不流暢
+- 如果出現問題，會出現 **"nonfluent-aphasia**"，並非病患不懂語言，而是講不出來，導致本身的語言功能不流暢
 
 #### Wernicke's area
 - 主要跟 "外部語言理解" 有關
-- 如果出現問題會導致 "fluent-aphasia"，患者可以講話流暢快速，但是內容本身沒有意義，同時寫作能力也會缺失
+- 如果出現問題會導致 **"fluent-aphasia"**，患者可以講話流暢快速，但是內容本身沒有意義，同時寫作能力也會缺失
 
 > [!Note]
 > - 這也被稱為 "word salad"，語言混亂 🤣
@@ -1583,7 +1589,7 @@ Cp-->|GABA|Gp([Globus pallidus<br>蒼白球])-->|GABA|Th([丘腦<br>會合])-->|
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/thalamus_structure_1030.jpg)
 
 #### 上視丘
-- 包含**脈絡叢 (choroid plexus**)，分泌腦脊髓液
+- 包含**脈絡叢 (choroid plexus**)，分泌腦脊髓液，因為側腦室的脈絡叢延伸到第三腦室這裡，而丘腦就在這裡
 - **松果體 (pineal gland)**，負責接收**視交叉上核 (suprachiasmatic nucleus)** 的晝夜規律訊號，並且分泌褪黑激素
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/melatonin-hormone-molecule-structure_1030.jpg)
@@ -1769,8 +1775,16 @@ A[Entorhinal cortex（EC）<br>內嗅皮質<br>主要由 layer II 輸入]-->B([1
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/lateral_view_of_brain_stem_1204.png)
 
+
+> [!Important]
+> ##### 尤其要注意：
+> - **Brainstem（腦幹）≠ Hindbrain（後腦）！**
+>   - 腦幹 = 中腦＋橋腦＋延腦
+>   - 後腦 = 橋腦＋小腦＋延腦
+
+
 #### 呼吸中樞
-- pol 有兩個呼吸控制中心:
+- pon 有兩個呼吸控制中心:
   - apneustic (長吸中樞)
   - pneumotaxic (呼吸調節中樞)
 - 他們跟延髓的節律中心 (rhythmicity area) 一起作用配合，以控制呼吸
@@ -1943,7 +1957,6 @@ Ambien®) 跟興奮劑 (caffeine)
 - **白質在外，灰質在內**
 - 它們從顱骨的枕骨大孔 (foramen magnum) 一路延伸到第一腰椎 (lumbar vertebra)
 - 裡面的灰質呈現蝴蝶型排列，有左背角跟右背角 (dorsal horn)，以及左腹角跟右腹角 (ventral horn)
-  - 通常感覺在腹側，動作在背側
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/overall_structure_of_spinal_cord_1215.png)
 
@@ -1990,7 +2003,6 @@ Ambien®) 跟興奮劑 (caffeine)
 - 這些神經元的soma位於 precentral gyrus (初級運動皮質) 以及 superior frontal gyrus (額上迴)
   - 大約8成的它們在**延髓的錐體束交叉**，並向下延伸，形成外側皮質脊髓束
   - 剩下2成沒有交叉的，直接向下延伸形成**前皮質脊髓束**，他們會在將要離開脊髓後才交叉
-- 
   
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_of_pyramidal_tract_1215.png)
 
